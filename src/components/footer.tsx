@@ -16,22 +16,22 @@ export default function Footer() {
   const socialLinks = [
     {
       name: 'YouTube',
-      href: 'https://www.youtube.com/@wasleyoc',
+      href: 'https://www.youtube.com/@wasleyrec',
       icon: Youtube,
     },
     {
       name: 'Instagram',
-      href: 'https://instagram.com/wasleyoc',
+      href: 'https://instagram.com/wasleyrec',
       icon: Instagram,
     },
     {
       name: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/wasleyoc',
+      href: 'https://www.linkedin.com/in/wasleyrec',
       icon: Linkedin,
     },
     {
       name: 'Twitter',
-      href: 'https://x.com/wasleyoc',
+      href: 'https://x.com/wasleyrec',
       icon: Twitter,
     },
     {
