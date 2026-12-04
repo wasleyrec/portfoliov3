@@ -124,7 +124,7 @@ export default function Footer() {
             Feito por{' '}
             <Heart className="text-red-500 fill-red-500/20" size={14} /> by{' '}
             <a
-              href="https://www.linkedin.com/in/wasleyoc/"
+              href="https://www.linkedin.com/in/wasleyrec/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-white transition-colors underline decoration-dotted underline-offset-4"
